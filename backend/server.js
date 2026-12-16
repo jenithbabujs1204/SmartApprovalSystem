@@ -16,6 +16,11 @@ const PORT = process.env.PORT || 5000;
 app.use(cors());
 app.use(express.json());
 
+// Root Health Check Route
+app.get('/', (req, res) => {
+  res.json({ status: 'OK', message: 'Smart Approval System Backend is running!' });
+});
+
 // 2. JWT & Role Middleware
 const auth = (req, res, next) => {
   const header = req.headers.authorization;
