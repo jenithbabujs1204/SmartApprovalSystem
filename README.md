@@ -171,5 +171,5 @@ Open `http://localhost:5173` in your browser.
 
 ## 8. Live Deployment Links
 * **Live Frontend URL:** `<Insert your Vercel / Netlify deployed link here>`
-* **Live Backend URL:** `<Insert your Render / Railway deployed link here>`
+* **Live Backend URL:** `<https://smartapprovalsystem.onrender.com/>'
 * **GitHub Repository:** `<Insert your GitHub repository link here>`
