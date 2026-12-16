@@ -1,7 +1,9 @@
 import axios from 'axios';
 
+const HOST = 'smartapprovalsystem.onrender.com';
+
 const API = axios.create({
-  baseURL: 'https://onrender.com',
+  baseURL: `https://${HOST}/api`,
 });
 
 API.interceptors.request.use((config) => {
