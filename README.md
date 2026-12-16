@@ -170,6 +170,6 @@ Open `http://localhost:5173` in your browser.
 ---
 
 ## 8. Live Deployment Links
-* **Live Frontend URL:** `<Insert your Vercel / Netlify deployed link here>`
+* **Live Frontend URL:** `<https://smart-approval-system.vercel.app/>'
 * **Live Backend URL:** `<https://smartapprovalsystem.onrender.com/>'
-* **GitHub Repository:** `<Insert your GitHub repository link here>`
+
